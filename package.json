@@ -1,0 +1,33 @@
+{
+  "name": "framework-e2e-con-playwright-typescript",
+  "version": "1.0.0",
+  "description": "Framework de pruebas E2E con Playwright y TypeScript aplicando Page Object Model (POM) sobre SauceDemo.",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:chromium": "playwright test --project=chromium",
+    "test:auth": "playwright test tests/auth",
+    "test:inventory": "playwright test tests/inventory",
+    "test:cart": "playwright test tests/cart",
+    "test:checkout": "playwright test tests/checkout",
+    "report": "playwright show-report",
+    "screenshots": "playwright test --config=playwright.screenshots.config.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "e2e",
+    "pom",
+    "page-object-model",
+    "saucedemo",
+    "qa-automation"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  }
+}
